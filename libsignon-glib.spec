@@ -9,10 +9,10 @@
 Summary:	Authorization and authentication management for glib
 Name:		libsignon-glib
 Version:	2.1
-Release:	20
+Release:	21
 Group:		System/Libraries
 License:	LGPLv2
-Url:		https://code.google.com/p/accounts-sso/
+Url:		https://gitlab.com/accounts-sso/libsignon-glib
 Source0:	https://accounts-sso.googlecode.com/files/%{name}-%{version}.tar.gz
 # the shared dbus interfaces are maintained in a separate git submodule
 %define ifaces  signon-dbus-specification
